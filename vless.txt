@@ -2,4 +2,3 @@ vless://9fb5a01f-6b3f-40b5-a551-7688d1e0db77@jimlam7230.alwaysdata.net:443?encry
 vless://9fb5a01f-6b3f-40b5-a551-7688d1e0db77@node.1983723.xyz:443?encryption=none&security=tls&sni=node.1983723.xyz&type=ws&host=node.1983723.xyz&path=%2F5cb0e2eda2d646ef8c03a38b2f5a3030#jimlam7230-CF
 vless://38193d6d-a844-4dae-8a3b-70cb37b385b7@93.127.143.131:10075?encryption=none&security=reality&sni=apple.com&pbk=gU7SJf3S8KIkiBfA5M_JywPXnPDd8HLaCwMi0gZ3MXE&sid=ac116a77&type=tcp&fp=chrome#db-%E7%BE%8E%E5%9B%BD
 vless://38193d6d-a844-4dae-8a3b-70cb37b385b7@db.1983723.xyz:443?encryption=none&security=tls&sni=db.1983723.xyz&fp=chrome&type=ws&path=%2Fvless#db-CF
-vless://9e795e84-f01a-455c-8ae0-7b93f40eb14a@fh.iping.ggff.net:443?encryption=none&security=reality&sni=iping.ggff.net&fp=chrome&pbk=Lp9g-RXX1BLWGcy6dCcwHi7Bo40KMEq1XCukYjfU8kE&sid=d552&flow=xtls-rprx-vision&type=tcp&allowInsecure=1#Oracle-Phoenix
