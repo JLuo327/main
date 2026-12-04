@@ -5,3 +5,4 @@ vless://38193d6d-a844-4dae-8a3b-70cb37b385b7@db.1983723.xyz:443?encryption=none&
 vless://9e795e84-f01a-455c-8ae0-7b93f40eb14a@fh.iping.ggff.net:443?encryption=none&security=reality&sni=iping.ggff.net&fp=chrome&pbk=Lp9g-RXX1BLWGcy6dCcwHi7Bo40KMEq1XCukYjfU8kE&sid=d552&flow=xtls-rprx-vision&type=tcp&allowInsecure=1#Oracle-Phoenix
 vless://a2b84760-2242-41fd-9817-32e44d0c2c48@us5.nodaroo.fun:25906?encryption=none&security=reality&sni=apple.com&fp=chrome&pbk=RY8FqQenXYut0W2uJMiWMWlW3KXklsPFP7RtVYnrZg0&sid=ed8e93bd&type=tcp#nodaroo-vless
 hysteria2://BW9aYQnbGETZ8cTacR4Q@us5.nodaroo.fun:25906/?sni=us5.nodaroo.fun&insecure=1#nodaroo-hy2
+hysteria2://06e5c115906b8e65fe2377b0@93.127.143.131:10083/?sni=db.1983723.xyz&insecure=1#db-HY2
