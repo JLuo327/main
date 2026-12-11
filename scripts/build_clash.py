@@ -250,14 +250,15 @@ def safe_token(s):
 def tier_tag(v):
     """Residential-vs-datacenter label prefixed to each node name, from the
     ip-api verdict: clean residential, residential but already seen as a VPN
-    exit, datacenter (hosting), or unknown because the check degraded."""
+    exit, datacenter (hosting), or unknown because the check degraded.
+    Plain text only -- the user asked for no icons in node names."""
     if v is None:
-        return "❓未知-"
+        return "[未知]-"
     if v["hosting"]:
-        return "🖥️机房-"
+        return "[机房]-"
     if v["proxy"]:
-        return "🏠家宽(VPN)-"
-    return "🏠纯净家宽-"
+        return "[家宽VPN]-"
+    return "[纯净家宽]-"
 
 
 def main():
