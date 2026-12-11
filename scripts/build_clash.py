@@ -247,6 +247,19 @@ def safe_token(s):
     return bool(s) and bool(_TOKEN_RE.match(str(s)))
 
 
+def tier_tag(v):
+    """Residential-vs-datacenter label prefixed to each node name, from the
+    ip-api verdict: clean residential, residential but already seen as a VPN
+    exit, datacenter (hosting), or unknown because the check degraded."""
+    if v is None:
+        return "❓未知-"
+    if v["hosting"]:
+        return "🖥️机房-"
+    if v["proxy"]:
+        return "🏠家宽(VPN)-"
+    return "🏠纯净家宽-"
+
+
 def main():
     ap = argparse.ArgumentParser(
         description="Build a Mihomo subscription from the VPN Gate node list.")
@@ -331,11 +344,11 @@ def main():
             print("skip unsafe yaml field", r["HostName"], file=sys.stderr)
             continue
         is_spare = r["IP"] in spare_ips
-        name = "%s-%02d-%s%s" % (country, i,
-                                 node_name(country, r)[len(country) + 1:],
-                                 "·备胎-已标记" if is_spare else "")
-        names.append(name)
         v = verdicts.get(r["IP"])
+        name = "%s%s-%02d-%s%s" % (tier_tag(v), country, i,
+                                    node_name(country, r)[len(country) + 1:],
+                                    "·备胎-已标记" if is_spare else "")
+        names.append(name)
         report.append({"name": name, "host": r["HostName"], "ip": r["IP"], "score": score,
                        "speed_mbps": round(speed / 1e6), "sessions": sess,
                        "tier": "spare" if is_spare else "main",
