@@ -1,0 +1,6 @@
+{
+  "_comment": "Copy to /opt/mihomo-homeline/docker_gws.local.json (chmod 600, never commit). Maps country -> [[proxy name, loopback SOCKS port]] of the sticky Docker gateways started by gateway/setup-lines.sh.example. Ports must match the -p 127.0.0.1:<port>:1080 mappings.",
+  "JP": [["JP-DOCKER-STICKY", 11081]],
+  "KR": [["KR-DOCKER-STICKY", 11082]],
+  "US": [["US-DOCKER-STICKY", 11083]]
+}

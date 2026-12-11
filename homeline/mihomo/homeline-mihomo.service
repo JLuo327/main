@@ -1,0 +1,15 @@
+[Unit]
+Description=Homeline multi-country mihomo (sticky Docker gateways + OpenVPN hot-standby pools)
+Documentation=https://github.com/JLuo327/main/tree/main/homeline
+After=network-online.target docker.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+ExecStart=/usr/local/bin/mihomo -d /opt/mihomo-homeline -f /opt/mihomo-homeline/runtime.yaml
+Restart=always
+RestartSec=5
+LimitNOFILE=65535
+
+[Install]
+WantedBy=multi-user.target

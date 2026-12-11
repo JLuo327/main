@@ -1,0 +1,76 @@
+#!/bin/bash
+# Start one sticky OpenVPN gateway container per country and write the Mihomo-side knob files.
+#
+# This is step 3 of the quick start. Before running it you need, per country:
+#   /opt/homeline/scan-<CC>/working-<CC>.ovpn   (a node that passed gateway/scan.sh)
+#   /opt/homeline/scan-<CC>/auth.txt            (VPN Gate public login: two lines "vpn" / "vpn")
+#
+# Everything here is placeholder-safe: no real IPs. Replace <...> values on your host only.
+set -eu
+BASE=/opt/homeline
+MIH=/opt/mihomo-homeline
+IMAGE=homeline-gw:v2          # docker build -t homeline-gw:v2 gateway/
+
+sudo mkdir -p "$MIH"
+sudo chown "$USER:$USER" "$MIH"
+chmod 700 "$MIH"
+
+# --- Mihomo config: random SOCKS credentials + sticky gateway map + anti-scan tuning -------
+if [ ! -f "$MIH/homeline.env" ]; then
+  GU="gw$(openssl rand -hex 3)"
+  GP="$(openssl rand -hex 16)"
+  cat > "$MIH/homeline.env" <<EOF
+HOMELINE_DIR=$MIH
+HOMELINE_MIHOMO_BIN=/usr/local/bin/mihomo
+HOMELINE_CTRL_PORT=29090
+HOMELINE_COUNTRY_SOCKS={"JP": 21080, "KR": 28084, "US": 28085}
+HOMELINE_DOCKER_GWS_FILE=$MIH/docker_gws.local.json
+HOMELINE_DOCKER_GW_USER=$GU
+HOMELINE_DOCKER_GW_PASS=$GP
+HOMELINE_REFRESH_INTERVAL=1800
+HOMELINE_SPARSE_INTERVAL=600
+HOMELINE_HOT_STANDBY_DEPTH=6
+HOMELINE_PRECHECK_TOP=12
+HOMELINE_PROBE_CONCURRENCY=4
+HOMELINE_VERIFY_CONCURRENCY=1
+HOMELINE_ALLOW_SOFTETHER=0
+HOMELINE_CDN_OFFLOAD=0
+EOF
+  chmod 600 "$MIH/homeline.env"
+fi
+GU=$(grep '^HOMELINE_DOCKER_GW_USER=' "$MIH/homeline.env" | cut -d= -f2)
+GP=$(grep '^HOMELINE_DOCKER_GW_PASS=' "$MIH/homeline.env" | cut -d= -f2)
+
+# country -> [proxy name, loopback SOCKS port]; ports must match HOMELINE_COUNTRY_SOCKS entries
+# only in the sense that each country needs its own free loopback port.
+cat > "$MIH/docker_gws.local.json" <<EOF
+{"JP": [["JP-DOCKER-STICKY", 11081]], "KR": [["KR-DOCKER-STICKY", 11082]], "US": [["US-DOCKER-STICKY", 11083]]}
+EOF
+chmod 600 "$MIH/docker_gws.local.json"
+
+setup_line() {
+  cc="$1"; name="$2"; sport="$3"
+  lower=$(echo "$name" | tr 'A-Z' 'a-z')
+  d="$BASE/$lower"
+  mkdir -p "$d/ovpn"
+  sudo cp "$BASE/scan-$cc/working-$cc.ovpn" "$d/ovpn/client.ovpn"
+  sudo cp "$BASE/scan-$cc/auth.txt" "$d/ovpn/auth.txt"
+  sudo chown "$USER:$USER" "$d/ovpn/client.ovpn" "$d/ovpn/auth.txt"
+  chmod 600 "$d/ovpn/client.ovpn" "$d/ovpn/auth.txt"
+  printf 'GATE_USER=%s\nGATE_PASS=%s\n' "$GU" "$GP" > "$d/.env"
+  chmod 600 "$d/.env"
+  sudo docker rm -f "vpngw-$lower-gateway" >/dev/null 2>&1 || true
+  sudo docker run -d --name "vpngw-$lower-gateway" --restart unless-stopped \
+    --dns 8.8.8.8 --memory 48m --cap-add NET_ADMIN --device /dev/net/tun \
+    --env-file "$d/.env" -p "127.0.0.1:$sport:1080" -v "$d/ovpn:/vpn" "$IMAGE" >/dev/null
+  echo "gateway $name on 127.0.0.1:$sport (remote $(grep -m1 '^remote ' "$d/ovpn/client.ovpn" | awk '{print $2":"$3}'))"
+}
+
+setup_line JP JP 11081
+setup_line KR KR 11082
+setup_line US US 11083
+sleep 20
+for p in 11081 11082 11083; do
+  echo "-- port $p"
+  sudo docker ps --filter "publish=$p" --format '  {{.Names}} {{.Status}}'
+done

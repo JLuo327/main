@@ -1,0 +1,37 @@
+{
+  "_comment": "APPEND-ONLY YAML/JSON fragment: add these pieces to an Xray config you already run. Back up the file first (config.json.bak-<date>), add the pieces, run `xray run -test -c <config>` until it prints Configuration OK, then restart only xray.service. Never delete or reorder existing clients, outbounds or routing rules. Every value below is a placeholder: generate UUIDs on your host with `xray uuid`.",
+  "step_1_tag_your_existing_inbound": {
+    "_why": "Routing rules need to name the inbound. If it has no tag, give it one (a tag alone changes nothing else).",
+    "tag": "<EXISTING_INBOUND_TAG>"
+  },
+  "step_2_clients_to_append_to_that_inbound": {
+    "_why": "One UUID per country, routed by user. Match the existing clients' shape: no flow on a plain VLESS+Reality TCP inbound. If the inbound uses xtls-rprx-vision, add \"flow\": \"xtls-rprx-vision\" to each new client as well.",
+    "clients": [
+      { "id": "<UUID_JP>", "email": "hl-jp@hub" },
+      { "id": "<UUID_KR>", "email": "hl-kr@hub" },
+      { "id": "<UUID_US>", "email": "hl-us@hub" }
+    ]
+  },
+  "step_3_outbounds_to_append": {
+    "_why": "One loopback SOCKS outbound per country, pointing at the listeners Mihomo generates (HOMELINE_COUNTRY_SOCKS).",
+    "outbounds": [
+      { "tag": "out-hl-jp", "protocol": "socks", "settings": { "servers": [{ "address": "127.0.0.1", "port": 21080 }] } },
+      { "tag": "out-hl-kr", "protocol": "socks", "settings": { "servers": [{ "address": "127.0.0.1", "port": 28084 }] } },
+      { "tag": "out-hl-us", "protocol": "socks", "settings": { "servers": [{ "address": "127.0.0.1", "port": 28085 }] } }
+    ]
+  },
+  "step_4_routing_rules_to_prepend": {
+    "_why": "Prepend these above your existing rules so per-user country routing wins; everything else keeps falling through as before.",
+    "rules": [
+      { "type": "field", "inboundTag": ["<EXISTING_INBOUND_TAG>"], "user": ["hl-jp@hub"], "outboundTag": "out-hl-jp" },
+      { "type": "field", "inboundTag": ["<EXISTING_INBOUND_TAG>"], "user": ["hl-kr@hub"], "outboundTag": "out-hl-kr" },
+      { "type": "field", "inboundTag": ["<EXISTING_INBOUND_TAG>"], "user": ["hl-us@hub"], "outboundTag": "out-hl-us" }
+    ]
+  },
+  "_notes": [
+    "One public port for everything: clients share the entry's address/port and differ only by UUID. Reality keys and dest stay exactly as they were.",
+    "Client display names used in the reference deployment: 🇯🇵 日本家宽 / 🇰🇷 韩国家宽 / 🇺🇸 美国家宽 (add 🇬🇧 英国家宽 / 🇭🇰 香港家宽 the same way).",
+    "Before reloading, confirm every existing client still works after the restart, not just the new ones.",
+    "If you have no Xray inbound yet, create one VLESS+Reality inbound and still expose only that single port."
+  ]
+}

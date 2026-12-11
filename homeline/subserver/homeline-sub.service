@@ -1,0 +1,18 @@
+[Unit]
+Description=Homeline subscription endpoint (loopback only, random-token path)
+Documentation=https://github.com/JLuo327/main/tree/main/homeline
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/homeline/subserver
+ExecStart=/usr/bin/python3 /opt/homeline/subserver/subserver.py
+Restart=always
+RestartSec=3
+Environment=PYTHONUNBUFFERED=1
+# Listen port only (loopback); the reverse proxy / tunnel decides the public hostname.
+Environment=HOMELINE_SUB_PORT=18099
+
+[Install]
+WantedBy=multi-user.target

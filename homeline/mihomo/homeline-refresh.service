@@ -1,0 +1,18 @@
+[Unit]
+Description=Homeline pool refresh daemon (VPN Gate standbys -> mihomo runtime.yaml)
+Documentation=https://github.com/JLuo327/main/tree/main/homeline
+After=network-online.target homeline-mihomo.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/mihomo-homeline
+Environment=PYTHONUNBUFFERED=1
+ExecStart=/usr/bin/python3 /opt/mihomo-homeline/refresh_pool.py
+Restart=always
+RestartSec=30
+Nice=10
+LimitNOFILE=65535
+
+[Install]
+WantedBy=multi-user.target
