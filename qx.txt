@@ -1,0 +1,10 @@
+shadowsocks=93.127.143.131:10085, method=chacha20-ietf-poly1305, password=jvMLueqZ_-PrV4YaBILC_aVV, fast-open=false, udp-relay=false, tag=JP家宽-自动池
+shadowsocks=93.127.143.131:10086, method=chacha20-ietf-poly1305, password=h0yTXKbLljYntbXQYCAnECS2, fast-open=false, udp-relay=false, tag=JP家宽-钉死
+vless=jimlam7230.alwaysdata.net:443, method=none, password=9fb5a01f-6b3f-40b5-a551-7688d1e0db77, obfs=wss, obfs-host=jimlam7230.alwaysdata.net, obfs-uri=/5cb0e2eda2d646ef8c03a38b2f5a3030, fast-open=false, udp-relay=false, tag=jimlam7230
+vless=node.1983723.xyz:443, method=none, password=9fb5a01f-6b3f-40b5-a551-7688d1e0db77, obfs=wss, obfs-host=node.1983723.xyz, obfs-uri=/5cb0e2eda2d646ef8c03a38b2f5a3030, fast-open=false, udp-relay=false, tag=jimlam7230-CF
+vless=93.127.143.131:10075, method=none, password=38193d6d-a844-4dae-8a3b-70cb37b385b7, obfs=over-tls, obfs-host=apple.com, reality-base64-pubkey=gU7SJf3S8KIkiBfA5M_JywPXnPDd8HLaCwMi0gZ3MXE, reality-hex-shortid=ac116a77, fast-open=false, udp-relay=false, tag=db-美国
+vless=db.1983723.xyz:443, method=none, password=38193d6d-a844-4dae-8a3b-70cb37b385b7, obfs=wss, obfs-host=db.1983723.xyz, obfs-uri=/vless, fast-open=false, udp-relay=false, tag=db-CF
+vless=fh.iping.ggff.net:443, method=none, password=9e795e84-f01a-455c-8ae0-7b93f40eb14a, obfs=over-tls, obfs-host=iping.ggff.net, reality-base64-pubkey=Lp9g-RXX1BLWGcy6dCcwHi7Bo40KMEq1XCukYjfU8kE, reality-hex-shortid=d552, vless-flow=xtls-rprx-vision, fast-open=false, udp-relay=false, tag=Oracle-Phoenix
+vless=us5.nodaroo.fun:25906, method=none, password=a2b84760-2242-41fd-9817-32e44d0c2c48, obfs=over-tls, obfs-host=apple.com, reality-base64-pubkey=RY8FqQenXYut0W2uJMiWMWlW3KXklsPFP7RtVYnrZg0, reality-hex-shortid=ed8e93bd, fast-open=false, udp-relay=false, tag=nodaroo-vless
+hysteria2=us5.nodaroo.fun:25906, password=BW9aYQnbGETZ8cTacR4Q, tls-host=us5.nodaroo.fun, tls-verification=false, udp-relay=true, tag=nodaroo-hy2
+hysteria2=93.127.143.131:10083, password=06e5c115906b8e65fe2377b0, tls-host=db.1983723.xyz, tls-verification=false, udp-relay=true, tag=db-HY2
