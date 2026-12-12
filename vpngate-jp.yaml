@@ -18,10 +18,10 @@ dns:
     - 223.5.5.5
 
 proxies:
-  - name: "[纯净家宽]-JP-01-vpn219650000-b617"
+  - name: "[纯净家宽]-JP-01-vpn133548335-4698"
     type: openvpn
-    server: 116.67.212.245
-    port: 1254
+    server: 128.27.46.199
+    port: 1960
     proto: tcp
     udp: false
     username: "vpn"
@@ -109,10 +109,10 @@ proxies:
       wmE9Mmlbq1emDeROivjCfoGhR3kZXW1pTKlLh6ZMUQUOpptdXva8XxfoqQwa3enA
       M7muBbF0XN7VO80iJPv+PmIZdEIAkpwKfi201YB+BafCIuGxIF50Vg==
       -----END RSA PRIVATE KEY-----
-  - name: "[纯净家宽]-JP-02-vpn608303735-ec26"
+  - name: "[纯净家宽]-JP-02-vpn844197835-b27d"
     type: openvpn
-    server: 220.211.197.13
-    port: 1559
+    server: 115.37.160.34
+    port: 1411
     proto: tcp
     udp: false
     username: "vpn"
@@ -200,12 +200,12 @@ proxies:
       wmE9Mmlbq1emDeROivjCfoGhR3kZXW1pTKlLh6ZMUQUOpptdXva8XxfoqQwa3enA
       M7muBbF0XN7VO80iJPv+PmIZdEIAkpwKfi201YB+BafCIuGxIF50Vg==
       -----END RSA PRIVATE KEY-----
-  - name: "[纯净家宽]-JP-03-vpn111083659-4619"
+  - name: "[纯净家宽]-JP-03-vpn582639881-84a9"
     type: openvpn
-    server: 221.112.188.5
-    port: 1691
-    proto: udp
-    udp: true
+    server: 60.104.245.143
+    port: 1249
+    proto: tcp
+    udp: false
     username: "vpn"
     password: "vpn"
     cipher: AES-128-CBC
@@ -382,9 +382,9 @@ proxies:
       wmE9Mmlbq1emDeROivjCfoGhR3kZXW1pTKlLh6ZMUQUOpptdXva8XxfoqQwa3enA
       M7muBbF0XN7VO80iJPv+PmIZdEIAkpwKfi201YB+BafCIuGxIF50Vg==
       -----END RSA PRIVATE KEY-----
-  - name: "[家宽VPN]-JP-05-pubvpn-165-5d48"
+  - name: "[家宽VPN]-JP-05-pubvpn-153-ee0a"
     type: openvpn
-    server: 219.100.37.127
+    server: 219.100.37.109
     port: 443
     proto: tcp
     udp: false
@@ -473,9 +473,9 @@ proxies:
       wmE9Mmlbq1emDeROivjCfoGhR3kZXW1pTKlLh6ZMUQUOpptdXva8XxfoqQwa3enA
       M7muBbF0XN7VO80iJPv+PmIZdEIAkpwKfi201YB+BafCIuGxIF50Vg==
       -----END RSA PRIVATE KEY-----
-  - name: "[家宽VPN]-JP-06-pubvpn-153-ee0a"
+  - name: "[家宽VPN]-JP-06-pubvpn-165-5d48"
     type: openvpn
-    server: 219.100.37.109
+    server: 219.100.37.127
     port: 443
     proto: tcp
     udp: false
@@ -746,9 +746,9 @@ proxies:
       wmE9Mmlbq1emDeROivjCfoGhR3kZXW1pTKlLh6ZMUQUOpptdXva8XxfoqQwa3enA
       M7muBbF0XN7VO80iJPv+PmIZdEIAkpwKfi201YB+BafCIuGxIF50Vg==
       -----END RSA PRIVATE KEY-----
-  - name: "[家宽VPN]-JP-09-pubvpn-159-0f5f"
+  - name: "[家宽VPN]-JP-09-pubvpn-78-44a9"
     type: openvpn
-    server: 219.100.37.112
+    server: 219.100.37.53
     port: 443
     proto: tcp
     udp: false
@@ -837,10 +837,10 @@ proxies:
       wmE9Mmlbq1emDeROivjCfoGhR3kZXW1pTKlLh6ZMUQUOpptdXva8XxfoqQwa3enA
       M7muBbF0XN7VO80iJPv+PmIZdEIAkpwKfi201YB+BafCIuGxIF50Vg==
       -----END RSA PRIVATE KEY-----
-  - name: "[家宽VPN]-JP-10-vpn344602886-64f9"
+  - name: "[家宽VPN]-JP-10-vpn981697033-b07b"
     type: openvpn
-    server: 113.153.88.108
-    port: 1566
+    server: 113.145.230.120
+    port: 1254
     proto: tcp
     udp: false
     username: "vpn"
@@ -928,10 +928,10 @@ proxies:
       wmE9Mmlbq1emDeROivjCfoGhR3kZXW1pTKlLh6ZMUQUOpptdXva8XxfoqQwa3enA
       M7muBbF0XN7VO80iJPv+PmIZdEIAkpwKfi201YB+BafCIuGxIF50Vg==
       -----END RSA PRIVATE KEY-----
-  - name: "[家宽VPN]-JP-11-vpn254588575-d6ee"
+  - name: "[家宽VPN]-JP-11-vpn748539980-4b86"
     type: openvpn
-    server: 159.28.242.14
-    port: 1856
+    server: 60.93.7.71
+    port: 1717
     proto: tcp
     udp: false
     username: "vpn"
@@ -1019,10 +1019,10 @@ proxies:
       wmE9Mmlbq1emDeROivjCfoGhR3kZXW1pTKlLh6ZMUQUOpptdXva8XxfoqQwa3enA
       M7muBbF0XN7VO80iJPv+PmIZdEIAkpwKfi201YB+BafCIuGxIF50Vg==
       -----END RSA PRIVATE KEY-----
-  - name: "[家宽VPN]-JP-12-vpn294431000-54cc"
+  - name: "[家宽VPN]-JP-12-vpn858819988-d942"
     type: openvpn
-    server: 106.174.122.123
-    port: 1426
+    server: 110.67.14.151
+    port: 1257
     proto: tcp
     udp: false
     username: "vpn"
@@ -1120,34 +1120,34 @@ proxy-groups:
     tolerance: 80
     lazy: false
     proxies:
-      - "[纯净家宽]-JP-01-vpn219650000-b617"
-      - "[纯净家宽]-JP-02-vpn608303735-ec26"
-      - "[纯净家宽]-JP-03-vpn111083659-4619"
+      - "[纯净家宽]-JP-01-vpn133548335-4698"
+      - "[纯净家宽]-JP-02-vpn844197835-b27d"
+      - "[纯净家宽]-JP-03-vpn582639881-84a9"
       - "[家宽VPN]-JP-04-pubvpn-255-83d2"
-      - "[家宽VPN]-JP-05-pubvpn-165-5d48"
-      - "[家宽VPN]-JP-06-pubvpn-153-ee0a"
+      - "[家宽VPN]-JP-05-pubvpn-153-ee0a"
+      - "[家宽VPN]-JP-06-pubvpn-165-5d48"
       - "[家宽VPN]-JP-07-pubvpn-49-363d"
       - "[家宽VPN]-JP-08-pubvpn-253-18fe"
-      - "[家宽VPN]-JP-09-pubvpn-159-0f5f"
-      - "[家宽VPN]-JP-10-vpn344602886-64f9"
-      - "[家宽VPN]-JP-11-vpn254588575-d6ee"
-      - "[家宽VPN]-JP-12-vpn294431000-54cc"
+      - "[家宽VPN]-JP-09-pubvpn-78-44a9"
+      - "[家宽VPN]-JP-10-vpn981697033-b07b"
+      - "[家宽VPN]-JP-11-vpn748539980-4b86"
+      - "[家宽VPN]-JP-12-vpn858819988-d942"
   - name: "节点选择"
     type: select
     proxies:
       - "自动切换"
-      - "[纯净家宽]-JP-01-vpn219650000-b617"
-      - "[纯净家宽]-JP-02-vpn608303735-ec26"
-      - "[纯净家宽]-JP-03-vpn111083659-4619"
+      - "[纯净家宽]-JP-01-vpn133548335-4698"
+      - "[纯净家宽]-JP-02-vpn844197835-b27d"
+      - "[纯净家宽]-JP-03-vpn582639881-84a9"
       - "[家宽VPN]-JP-04-pubvpn-255-83d2"
-      - "[家宽VPN]-JP-05-pubvpn-165-5d48"
-      - "[家宽VPN]-JP-06-pubvpn-153-ee0a"
+      - "[家宽VPN]-JP-05-pubvpn-153-ee0a"
+      - "[家宽VPN]-JP-06-pubvpn-165-5d48"
       - "[家宽VPN]-JP-07-pubvpn-49-363d"
       - "[家宽VPN]-JP-08-pubvpn-253-18fe"
-      - "[家宽VPN]-JP-09-pubvpn-159-0f5f"
-      - "[家宽VPN]-JP-10-vpn344602886-64f9"
-      - "[家宽VPN]-JP-11-vpn254588575-d6ee"
-      - "[家宽VPN]-JP-12-vpn294431000-54cc"
+      - "[家宽VPN]-JP-09-pubvpn-78-44a9"
+      - "[家宽VPN]-JP-10-vpn981697033-b07b"
+      - "[家宽VPN]-JP-11-vpn748539980-4b86"
+      - "[家宽VPN]-JP-12-vpn858819988-d942"
 
 rules:
   - MATCH,节点选择
