@@ -200,12 +200,12 @@ proxies:
       wmE9Mmlbq1emDeROivjCfoGhR3kZXW1pTKlLh6ZMUQUOpptdXva8XxfoqQwa3enA
       M7muBbF0XN7VO80iJPv+PmIZdEIAkpwKfi201YB+BafCIuGxIF50Vg==
       -----END RSA PRIVATE KEY-----
-  - name: "[纯净家宽]-JP-03-vpn679329164-c13f"
+  - name: "[纯净家宽]-JP-03-vpn110060260-c828"
     type: openvpn
-    server: 131.129.255.200
-    port: 29163
-    proto: udp
-    udp: true
+    server: 59.135.173.211
+    port: 1571
+    proto: tcp
+    udp: false
     username: "vpn"
     password: "vpn"
     cipher: AES-128-CBC
@@ -291,9 +291,9 @@ proxies:
       wmE9Mmlbq1emDeROivjCfoGhR3kZXW1pTKlLh6ZMUQUOpptdXva8XxfoqQwa3enA
       M7muBbF0XN7VO80iJPv+PmIZdEIAkpwKfi201YB+BafCIuGxIF50Vg==
       -----END RSA PRIVATE KEY-----
-  - name: "[家宽VPN]-JP-04-pubvpn-196-1301"
+  - name: "[家宽VPN]-JP-04-pubvpn-97-6398"
     type: openvpn
-    server: 219.100.37.194
+    server: 219.100.37.83
     port: 443
     proto: tcp
     udp: false
@@ -473,9 +473,9 @@ proxies:
       wmE9Mmlbq1emDeROivjCfoGhR3kZXW1pTKlLh6ZMUQUOpptdXva8XxfoqQwa3enA
       M7muBbF0XN7VO80iJPv+PmIZdEIAkpwKfi201YB+BafCIuGxIF50Vg==
       -----END RSA PRIVATE KEY-----
-  - name: "[家宽VPN]-JP-06-pubvpn-66-3d14"
+  - name: "[家宽VPN]-JP-06-pubvpn-65-bc37"
     type: openvpn
-    server: 219.100.37.52
+    server: 219.100.37.82
     port: 443
     proto: tcp
     udp: false
@@ -564,9 +564,9 @@ proxies:
       wmE9Mmlbq1emDeROivjCfoGhR3kZXW1pTKlLh6ZMUQUOpptdXva8XxfoqQwa3enA
       M7muBbF0XN7VO80iJPv+PmIZdEIAkpwKfi201YB+BafCIuGxIF50Vg==
       -----END RSA PRIVATE KEY-----
-  - name: "[家宽VPN]-JP-07-pubvpn-233-3a72"
+  - name: "[家宽VPN]-JP-07-pubvpn-133-b04e"
     type: openvpn
-    server: 219.100.37.173
+    server: 219.100.37.91
     port: 443
     proto: tcp
     udp: false
@@ -655,9 +655,9 @@ proxies:
       wmE9Mmlbq1emDeROivjCfoGhR3kZXW1pTKlLh6ZMUQUOpptdXva8XxfoqQwa3enA
       M7muBbF0XN7VO80iJPv+PmIZdEIAkpwKfi201YB+BafCIuGxIF50Vg==
       -----END RSA PRIVATE KEY-----
-  - name: "[家宽VPN]-JP-08-pubvpn-76-221b"
+  - name: "[家宽VPN]-JP-08-pubvpn-232-6dae"
     type: openvpn
-    server: 219.100.37.50
+    server: 219.100.37.170
     port: 443
     proto: tcp
     udp: false
@@ -746,9 +746,9 @@ proxies:
       wmE9Mmlbq1emDeROivjCfoGhR3kZXW1pTKlLh6ZMUQUOpptdXva8XxfoqQwa3enA
       M7muBbF0XN7VO80iJPv+PmIZdEIAkpwKfi201YB+BafCIuGxIF50Vg==
       -----END RSA PRIVATE KEY-----
-  - name: "[家宽VPN]-JP-09-pubvpn-192-5f4b"
+  - name: "[家宽VPN]-JP-09-pubvpn-58-2a77"
     type: openvpn
-    server: 219.100.37.209
+    server: 219.100.37.49
     port: 443
     proto: tcp
     udp: false
@@ -837,10 +837,10 @@ proxies:
       wmE9Mmlbq1emDeROivjCfoGhR3kZXW1pTKlLh6ZMUQUOpptdXva8XxfoqQwa3enA
       M7muBbF0XN7VO80iJPv+PmIZdEIAkpwKfi201YB+BafCIuGxIF50Vg==
       -----END RSA PRIVATE KEY-----
-  - name: "[家宽VPN]-JP-10-vpn110639311-4319"
+  - name: "[家宽VPN]-JP-10-vpn506288440-6124"
     type: openvpn
-    server: 106.153.16.152
-    port: 1764
+    server: 59.135.146.174
+    port: 1598
     proto: tcp
     udp: false
     username: "vpn"
@@ -928,10 +928,10 @@ proxies:
       wmE9Mmlbq1emDeROivjCfoGhR3kZXW1pTKlLh6ZMUQUOpptdXva8XxfoqQwa3enA
       M7muBbF0XN7VO80iJPv+PmIZdEIAkpwKfi201YB+BafCIuGxIF50Vg==
       -----END RSA PRIVATE KEY-----
-  - name: "[家宽VPN]-JP-11-vpn246938806-0417"
+  - name: "[家宽VPN]-JP-11-vpn475680815-83ed"
     type: openvpn
-    server: 111.238.167.52
-    port: 1512
+    server: 126.34.160.86
+    port: 1376
     proto: tcp
     udp: false
     username: "vpn"
@@ -1019,10 +1019,10 @@ proxies:
       wmE9Mmlbq1emDeROivjCfoGhR3kZXW1pTKlLh6ZMUQUOpptdXva8XxfoqQwa3enA
       M7muBbF0XN7VO80iJPv+PmIZdEIAkpwKfi201YB+BafCIuGxIF50Vg==
       -----END RSA PRIVATE KEY-----
-  - name: "[家宽VPN]-JP-12-vpn711677985-68c8"
+  - name: "[家宽VPN]-JP-12-vpn450574567-b506"
     type: openvpn
-    server: 60.126.0.2
-    port: 1730
+    server: 125.14.144.70
+    port: 995
     proto: tcp
     udp: false
     username: "vpn"
@@ -1122,32 +1122,32 @@ proxy-groups:
     proxies:
       - "[纯净家宽]-JP-01-vpn532403382-76bd"
       - "[纯净家宽]-JP-02-laud-6f4d"
-      - "[纯净家宽]-JP-03-vpn679329164-c13f"
-      - "[家宽VPN]-JP-04-pubvpn-196-1301"
+      - "[纯净家宽]-JP-03-vpn110060260-c828"
+      - "[家宽VPN]-JP-04-pubvpn-97-6398"
       - "[家宽VPN]-JP-05-pubvpn-225-45d8"
-      - "[家宽VPN]-JP-06-pubvpn-66-3d14"
-      - "[家宽VPN]-JP-07-pubvpn-233-3a72"
-      - "[家宽VPN]-JP-08-pubvpn-76-221b"
-      - "[家宽VPN]-JP-09-pubvpn-192-5f4b"
-      - "[家宽VPN]-JP-10-vpn110639311-4319"
-      - "[家宽VPN]-JP-11-vpn246938806-0417"
-      - "[家宽VPN]-JP-12-vpn711677985-68c8"
+      - "[家宽VPN]-JP-06-pubvpn-65-bc37"
+      - "[家宽VPN]-JP-07-pubvpn-133-b04e"
+      - "[家宽VPN]-JP-08-pubvpn-232-6dae"
+      - "[家宽VPN]-JP-09-pubvpn-58-2a77"
+      - "[家宽VPN]-JP-10-vpn506288440-6124"
+      - "[家宽VPN]-JP-11-vpn475680815-83ed"
+      - "[家宽VPN]-JP-12-vpn450574567-b506"
   - name: "节点选择"
     type: select
     proxies:
       - "自动切换"
       - "[纯净家宽]-JP-01-vpn532403382-76bd"
       - "[纯净家宽]-JP-02-laud-6f4d"
-      - "[纯净家宽]-JP-03-vpn679329164-c13f"
-      - "[家宽VPN]-JP-04-pubvpn-196-1301"
+      - "[纯净家宽]-JP-03-vpn110060260-c828"
+      - "[家宽VPN]-JP-04-pubvpn-97-6398"
       - "[家宽VPN]-JP-05-pubvpn-225-45d8"
-      - "[家宽VPN]-JP-06-pubvpn-66-3d14"
-      - "[家宽VPN]-JP-07-pubvpn-233-3a72"
-      - "[家宽VPN]-JP-08-pubvpn-76-221b"
-      - "[家宽VPN]-JP-09-pubvpn-192-5f4b"
-      - "[家宽VPN]-JP-10-vpn110639311-4319"
-      - "[家宽VPN]-JP-11-vpn246938806-0417"
-      - "[家宽VPN]-JP-12-vpn711677985-68c8"
+      - "[家宽VPN]-JP-06-pubvpn-65-bc37"
+      - "[家宽VPN]-JP-07-pubvpn-133-b04e"
+      - "[家宽VPN]-JP-08-pubvpn-232-6dae"
+      - "[家宽VPN]-JP-09-pubvpn-58-2a77"
+      - "[家宽VPN]-JP-10-vpn506288440-6124"
+      - "[家宽VPN]-JP-11-vpn475680815-83ed"
+      - "[家宽VPN]-JP-12-vpn450574567-b506"
 
 rules:
   - MATCH,节点选择
